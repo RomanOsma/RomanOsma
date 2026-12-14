@@ -24,6 +24,7 @@
 | **Lakehouse · Microsoft Fabric** | Arquitectura medallion (Bronze/Silver/Gold) en Fabric | [Repo](https://github.com/RomanOsma/Fabric) |
 | **Gestión de Biblioteca** | App en Streamlit para gestionar una biblioteca | [Demo](https://practicafinalapppy-nndjjmdxeuoxvtzwicnhj3.streamlit.app/) |
 | **Prácticas C++ · UNED** | Ejercicios y prácticas de programación del grado | [Repo](https://github.com/RomanOsma/Uned) |
+| **Plantilla Base IA** | Esqueleto reutilizable para programar con IA (VS Code + Claude Code / OpenCode): harness completo, flujo SDD, skills y scripts de configuración; gratis para empezar | [Repo](https://github.com/RomanOsma/plantilla-base-ia) |
 
 ## 🧰 Stack principal
 
