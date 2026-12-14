@@ -22,7 +22,6 @@
 | **Curso Cero de Matemáticas** | Guía interactiva en 12 bloques, de mi producción: teoría, fórmulas, ejercicios resueltos y modo chuleta (PDF) | [Web](https://romanosma.github.io/curso-cero/) · [Repo web](https://github.com/RomanOsma/RomanOsma.github.io) |
 | **SCL Inventory** | Inventario full-stack: API con **FastAPI + PostgreSQL** y frontend con **Django** | [Backend](https://github.com/RomanOsma/scl_backend_fastapi) · [Frontend](https://github.com/RomanOsma/scl_frontend_django) |
 | **Lakehouse · Microsoft Fabric** | Arquitectura medallion (Bronze/Silver/Gold) en Fabric | [Repo](https://github.com/RomanOsma/Fabric) |
-| **Gestión de Biblioteca** | App en Streamlit para gestionar una biblioteca | [Demo](https://practicafinalapppy-nndjjmdxeuoxvtzwicnhj3.streamlit.app/) |
 | **Prácticas C++ · UNED** | Ejercicios y prácticas de programación del grado | [Repo](https://github.com/RomanOsma/Uned) |
 | **Plantilla Base IA** | Esqueleto reutilizable para programar con IA (VS Code + Claude Code / OpenCode): harness completo, flujo SDD, skills y scripts de configuración; gratis para empezar | [Repo](https://github.com/RomanOsma/plantilla-base-ia) |
 
