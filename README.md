@@ -24,6 +24,7 @@
 | **Lakehouse · Microsoft Fabric** | Arquitectura medallion (Bronze/Silver/Gold) en Fabric | [Repo](https://github.com/RomanOsma/Fabric) |
 | **Prácticas C++ · UNED** | Ejercicios y prácticas de programación del grado | [Repo](https://github.com/RomanOsma/Uned) |
 | **Plantilla Base IA** | Esqueleto reutilizable para programar con IA (VS Code + Claude Code / OpenCode): harness completo, flujo SDD, skills y scripts de configuración; gratis para empezar | [Repo](https://github.com/RomanOsma/plantilla-base-ia) |
+| **Curso-MoureDev-IA** | Curso «El nuevo programador» (MoureDev) completado en local: Diario de Estudio en HTML/CSS/JS puro con SDD, multiagentes y MCP, + guía PDF paso a paso con el código completo | [Repo](https://github.com/RomanOsma/Curso-MoureDev-IA) · [Guía PDF](https://github.com/RomanOsma/Curso-MoureDev-IA/blob/main/docs/guia-reproduccion-curso.pdf) |
 
 ## 🧰 Stack principal
 
@@ -43,6 +44,7 @@
 ## 📚 Ahora mismo
 
 - 🎓 **Grado en Ingeniería en IA — UNED** (2026/27)
+- ✅ **Curso «El nuevo programador» (MoureDev)** — completado: Diario de Estudio con flujo SDD y equipo multiagente; guía PDF publicada en su repo
 - 🤖 **12 días con Gemini** — Código Facilito × Google (diciembre 2026): agentes, Gemini, MCP y despliegue en Cloud
 - ⚙️ Encontrando hueco para **n8n y automatización** en el tiempo libre
 
