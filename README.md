@@ -25,6 +25,8 @@
 | **Prácticas C++ · UNED** | Ejercicios y prácticas de programación del grado | [Repo](https://github.com/RomanOsma/Uned) |
 | **Plantilla Base IA** | Esqueleto reutilizable para programar con IA (VS Code + Claude Code / OpenCode): harness completo, flujo SDD, skills y scripts de configuración; gratis para empezar | [Repo](https://github.com/RomanOsma/plantilla-base-ia) |
 | **Curso-MoureDev-IA** | Curso «El nuevo programador» (MoureDev) completado en local: Diario de Estudio en HTML/CSS/JS puro con SDD, multiagentes y MCP, + guía PDF paso a paso con el código completo | [Repo](https://github.com/RomanOsma/Curso-MoureDev-IA) · [Guía PDF](https://github.com/RomanOsma/Curso-MoureDev-IA/blob/main/docs/guia-reproduccion-curso.pdf) |
+| **Domótica con Home Assistant** | La casa en un solo panel: Google Home y Smart Life/Tuya integrados en Docker, con acceso remoto (Tailscale + Funnel) y arranque en un clic | [Repo](https://github.com/RomanOsma/domotica-home-assistant) |
+| **ImagenVideo — pipeline imagen/vídeo** | Estudio de producción de una «video-novela» en local con ComfyUI: bibles, guiones, flujos (FLUX, SDXL, LTX-2), lotes y maratón nocturno | [Repo](https://github.com/RomanOsma/imagenvideo-pipeline) |
 
 ## 🧰 Stack principal
 
