@@ -28,6 +28,8 @@
 | **Domótica con Home Assistant** | La casa en un solo panel: Google Home y Smart Life/Tuya integrados en Docker, con acceso remoto (Tailscale + Funnel) y arranque en un clic | [Repo](https://github.com/RomanOsma/domotica-home-assistant) |
 | **ImagenVideo — pipeline imagen/vídeo** | Estudio de producción de una «video-novela» en local con ComfyUI: bibles, guiones, flujos (FLUX, SDXL, LTX-2), lotes y maratón nocturno | [Repo](https://github.com/RomanOsma/imagenvideo-pipeline) |
 | **Sistema Solar con IA** | 4 variantes de un sistema solar 3D construidas con IA (directa, harness, educativa y cinematográfica) más un orquestador que las compara; cada una con vista real capturada en navegador | [Repo](https://github.com/RomanOsma/sistema-solar-ia) |
+| **Voz para agentes** | Voz en español para respuestas finales de agentes de OpenCode: **Python**, **Edge TTS**, **faster-whisper**, push-to-talk y **web móvil** para escucharlas | [Repo](https://github.com/RomanOsma/Voz) |
+| **UILoadBat** | Interfaz de escritorio **Electron + Node.js** para lanzar y configurar los `.bat` de **Strata**, con vista previa de comandos y **benchmark** de configuraciones | [Repo](https://github.com/RomanOsma/UILoadBat) |
 
 ## 🧰 Stack principal
 
@@ -42,6 +44,7 @@
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117899?style=for-the-badge&logo=microsoft&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-9FEAF9?style=for-the-badge&logo=electron&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ## 📚 Ahora mismo
